@@ -1,0 +1,46 @@
+[user]
+	name = Harsh
+	email = harshbit10@gmail.com
+
+# for working with a specific GitHub org.
+[url "git@github.com:Harsh1737/"]
+    insteadOf = "cd:"
+
+[init]
+  defaultBranch = main
+
+[color]
+  ui = auto
+  diff = auto
+  status = auto
+  branch = auto
+  interactive = auto
+
+# git st → short for git status
+# git co <branch> → checkout a branch
+# git br → list branches
+# git cm "msg" → commit with message
+# git ca → amend last commit
+# git lg → beautiful one-line graph log
+# git last → show last commit
+# git unstage <file> → unstage a file
+# git discard <file> → discard local changes
+# git aa → add all changes
+# git undo → undo last commit (keeps changes)
+# git who → see who committed how much
+[alias]
+    sts = status
+    aa = add .
+    cm = commit -m
+    ca = commit --amend
+    last = log -1 HEAD
+    lg = log --oneline --graph --decorate --all
+    br = branch
+    co = checkout
+    unstage = restore --staged
+    discard = restore
+    undo = reset --soft HEAD~1
+    who = shortlog -sn
+
+[push]
+	autoSetupRemote = true
